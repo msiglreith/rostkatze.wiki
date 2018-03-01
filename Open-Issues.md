@@ -6,6 +6,8 @@ The current implementation of resource mapping uses one large heap-sized buffer,
 
 ## Compute shader copying with formats not supporting UAV
 
+UPD: Currently falling back to per-row copies and manually stitching together the images for non-pitch aligned resources. Format casts probably not applicable due to tiling.
+
 If we hit the slow non-pitch aligned path at buffer-to-image copying we will fallback to a custom compute shader path. Images require unordered access views to be used as transfer destination in such an operation. Some formats like BC doesn't support UAV, potentially requiring further aliasing with a resource. How will interplay aliasing with this?
 
 ## Pipeline barrier access masks
