@@ -39,7 +39,7 @@ typedef struct VkUWPSurfaceCreateInfoRKZ {
 ```C
 VkResult vkCreateUWPSurfaceRKZ(
     VkInstance                                  instance,
-    const VkUWPSurfaceCreateInfoRKZ*          pCreateInfo,
+    const VkUWPSurfaceCreateInfoRKZ*            pCreateInfo,
     const VkAllocationCallbacks*                pAllocator,
     VkSurfaceKHR*                               pSurface);
 
