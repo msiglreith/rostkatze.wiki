@@ -21,7 +21,7 @@ None
 
 ### New Enum Constants
 * Extending `VkStructureType`:
-  * VK_STRUCTURE_TYPE_UWP_SURFACE_CREATE_INFO_RKZ
+  * `VK_STRUCTURE_TYPE_UWP_SURFACE_CREATE_INFO_RKZ`
 
 ### New Enums
 None
